@@ -1,0 +1,11 @@
+# Robots.txt for Techclean Innovations Website
+# https://tcinnovations.in
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://tcinnovations.in/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1

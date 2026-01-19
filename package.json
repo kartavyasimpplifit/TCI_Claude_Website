@@ -1,0 +1,46 @@
+{
+  "name": "tcinnovations-website",
+  "version": "1.0.0",
+  "description": "Official website for Techclean Innovations - India's First Digitally-Enabled Mobile Sanitation Infrastructure Platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o",
+    "dev": "npx http-server -p 3000 -c-1",
+    "build": "echo 'Static site - no build needed'",
+    "lint:css": "npx stylelint 'css/**/*.css'",
+    "lint:js": "npx eslint 'js/**/*.js'"
+  },
+  "keywords": [
+    "techclean",
+    "innovations",
+    "sanitation",
+    "iot",
+    "smart-city",
+    "india",
+    "startup",
+    "clean-tech",
+    "ev",
+    "sustainability"
+  ],
+  "author": {
+    "name": "Techclean Innovations Pvt. Ltd.",
+    "email": "hello.tcinnovations@gmail.com",
+    "url": "https://tcinnovations.in"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tcinnovations/website.git"
+  },
+  "homepage": "https://tcinnovations.in",
+  "bugs": {
+    "url": "https://github.com/tcinnovations/website/issues",
+    "email": "hello.tcinnovations@gmail.com"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
